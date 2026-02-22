@@ -1,0 +1,13 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements (site vitrine écurie avec pension, en français).
+- [x] Scaffold the Project (structure créée manuellement car Node/npm indisponible sur la machine).
+- [x] Customize the Project (pages et styles vitrine implémentés).
+- [x] Install Required Extensions (aucune extension requise).
+- [x] Compile the Project (diagnostics passés sur HTML/CSS/JS, aucune erreur détectée).
+- [x] Create and Run Task (non requis pour ce site statique).
+- [x] Launch the Project (non lancé en mode debug, pas demandé par l'utilisateur).
+- [x] Ensure Documentation is Complete (README.md présent et instructions à jour).
+
+- Work through each checklist item systematically.
+- Keep communication concise and focused.
+- Follow development best practices.
